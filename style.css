@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #0f172a;
+  color: #e5e7eb;
+  line-height: 1.6;
+  justify-content: center;
+}
+
+/* HERO */
+.hero {
+  min-height: 100vh;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero h1 span {
+  color: #a78bfa;
+}
+
+.hero p {
+  color: #9ca3af;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  max-width: 500px;
+  
+}
+.profile-pic {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 3px solid #a78bfa;
+ align-items: center;
+ margin-bottom: 15px;
+ justify-content: center;
+  
+}
+
+
+.btn {
+  padding: 2px 14px;     /* controls height & width */
+  font-size: 13px;       /* smaller text */
+  line-height: 0;      /* IMPORTANT: reduces height */
+  border-radius: 4px;
+  font-weight: 600;
+  background-color: #a78bfa;
+  color: black;
+  text-decoration: none;
+  display: inline-flex; /* keeps height tight */
+  align-items: center; 
+  justify-content: center; /* vertically center text */
+}
+
+.btn.outline {
+  background: transparent;
+  border: 1px solid #9ca3af;
+  color: white;
+   align-items: center;
+   justify-content: center;
+}
+
+
+
+/* SECTIONS */
+.section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px 10px;
+}
+
+.section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #1f2933;
+  padding-bottom: 10px;
+}
+
+/* SKILLS */
+.skills span {
+  display: inline-block;
+  background-color: #1f2933;
+  padding: 10px 16px;
+  margin: 6px;
+  border-radius: 20px;
+}
+
+/* PROJECTS */
+.project {
+  background-color: #020617;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+/* LINKS */
+a {
+  color: #a78bfa;
+  text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #9ca3af;
+  border-top: 1px solid #1f2933;
+}
